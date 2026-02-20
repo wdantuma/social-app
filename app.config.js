@@ -213,6 +213,7 @@ module.exports = function (_config) {
       },
       web: {
         favicon: './assets/favicon.png',
+        port: 4201,
       },
       updates: {
         url: 'https://updates.bsky.app/manifest',

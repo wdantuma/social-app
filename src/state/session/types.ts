@@ -1,6 +1,5 @@
 import {type OAuthSession} from '@atproto/oauth-client-browser'
 
-import {type LogEvents} from '#/lib/statsig/statsig'
 import {type PersistedAccount} from '#/state/persisted'
 import {type Metrics} from '#/analytics/metrics'
 

@@ -1,9 +1,9 @@
 {
-	"client_id": "https://blacksky.community/oauth-client-metadata.json",
-	"client_name": "Blacksky Community",
-	"client_uri": "https://blacksky.community",
+	"client_id": "https://explorer.farmapps.eu/oauth-client-metadata.json",
+	"client_name": "Test client",
+	"client_uri": "https://explorer.farmapps.eu",
 	"redirect_uris": [
-		"https://blacksky.community/auth/web/callback"
+		"https://explorer.farmapps.eu/auth/web/callback"
 	],
 	"scope": "atproto transition:generic transition:email transition:chat.bsky",
 	"token_endpoint_auth_method": "none",

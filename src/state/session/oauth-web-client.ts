@@ -1,7 +1,7 @@
 import {BrowserOAuthClient} from '@atproto/oauth-client-browser'
 
 const OAUTH_BASE_URL: string =
-  process.env.EXPO_PUBLIC_OAUTH_BASE_URL || 'https://blacksky.community'
+  process.env.EXPO_PUBLIC_OAUTH_BASE_URL || 'https://explorer.farmapps.eu'
 
 const OAUTH_CLIENT_NAME: string =
   process.env.EXPO_PUBLIC_OAUTH_CLIENT_NAME || 'Blacksky Community'

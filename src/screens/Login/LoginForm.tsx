@@ -3,8 +3,7 @@ import {Keyboard, LayoutAnimation, View} from 'react-native'
 import {msg, Trans} from '@lingui/macro'
 import {useLingui} from '@lingui/react'
 
-import {isNetworkError} from '#/lib/strings/errors'
-import {cleanError} from '#/lib/strings/errors'
+import {cleanError, isNetworkError} from '#/lib/strings/errors'
 import {logger} from '#/logger'
 import {getWebOAuthClient} from '#/state/session/oauth-web-client'
 import {atoms as a} from '#/alf'
@@ -33,8 +32,8 @@ export const LoginForm = ({
   const onPressNext = async () => {
     if (isProcessing) return
     Keyboard.dismiss()
+    LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut)
     setError('')
-    setErrorField('none')
 
     const identifier = identifierValueRef.current.trim()
 
@@ -51,6 +50,7 @@ export const LoginForm = ({
       // Browser will redirect to authorization server
     } catch (e: any) {
       const errMsg = e.toString()
+      LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut)
       setIsProcessing(false)
       if (isNetworkError(e)) {
         logger.warn('Failed to start OAuth sign-in due to network error', {
@@ -75,13 +75,13 @@ export const LoginForm = ({
           <Trans>Account</Trans>
         </TextField.LabelText>
         <View style={[a.gap_sm]}>
-          <TextField.Root isInvalid={errorField === 'identifier'}>
+          <TextField.Root>
             <TextField.Icon icon={At} />
             <TextField.Input
               testID="loginUsernameInput"
               label={_(msg`Username or handle`)}
               autoCapitalize="none"
-              autoFocus={!IS_IOS}
+              autoFocus
               autoCorrect={false}
               autoComplete="username"
               returnKeyType="done"
@@ -89,7 +89,6 @@ export const LoginForm = ({
               defaultValue={initialHandle || ''}
               onChangeText={v => {
                 identifierValueRef.current = v
-                if (errorField) setErrorField('none')
               }}
               onSubmitEditing={onPressNext}
               editable={!isProcessing}

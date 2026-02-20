@@ -49,7 +49,7 @@
   dependencies:
     "@atproto-labs/pipe" "0.1.1"
 
-"@atproto-labs/handle-resolver@0.3.6":
+"@atproto-labs/handle-resolver@0.3.6", "@atproto-labs/handle-resolver@^0.3.6":
   version "0.3.6"
   resolved "https://registry.yarnpkg.com/@atproto-labs/handle-resolver/-/handle-resolver-0.3.6.tgz#bb2a5435995c4c4ddf75065a47417975c4b4a003"
   integrity sha512-qnSTXvOBNj1EHhp2qTWSX8MS5q3AwYU5LKlt5fBvSbCjgmTr2j0URHCv+ydrwO55KvsojIkTMgeMOh4YuY4fCA==
@@ -59,7 +59,7 @@
     "@atproto/did" "0.3.0"
     zod "^3.23.8"
 
-"@atproto-labs/identity-resolver@0.3.6":
+"@atproto-labs/identity-resolver@^0.3.6":
   version "0.3.6"
   resolved "https://registry.yarnpkg.com/@atproto-labs/identity-resolver/-/identity-resolver-0.3.6.tgz#bdb33099bda7c2eed64a8b1f92b8e493f960965b"
   integrity sha512-qoWqBDRobln0NR8L8dQjSp79E0chGkBhibEgxQa2f9WD+JbJdjQ0YvwwO5yeQn05pJoJmAwmI2wyJ45zjU7aWg==
@@ -99,20 +99,6 @@
   dependencies:
     "@atproto/xrpc" "^0.7.6"
     "@atproto/xrpc-server" "^0.10.0"
-
-"@atproto/api@^0.16.7":
-  version "0.16.11"
-  resolved "https://registry.yarnpkg.com/@atproto/api/-/api-0.16.11.tgz#b43e90c7a16ce7391129d7be2f57067699211771"
-  integrity sha512-1dhfQNHiclb102RW+Ea8Nft5olfqU0Ev/vlQaSX6mWNo1aP5zT+sPODJ8+BTUOYk3vcuvL7QMkqA/rLYy2PMyw==
-  dependencies:
-    "@atproto/common-web" "^0.4.3"
-    "@atproto/lexicon" "^0.5.1"
-    "@atproto/syntax" "^0.4.1"
-    "@atproto/xrpc" "^0.7.5"
-    await-lock "^2.2.2"
-    multiformats "^9.9.0"
-    tlds "^1.234.0"
-    zod "^3.23.8"
 
 "@atproto/api@^0.18.20":
   version "0.18.20"
@@ -256,7 +242,7 @@
     "@atproto/syntax" "^0.4.3"
     zod "^3.23.8"
 
-"@atproto/common-web@^0.4.17", "@atproto/common-web@^0.4.3", "@atproto/common-web@^0.4.4", "@atproto/common-web@^0.4.7":
+"@atproto/common-web@^0.4.17", "@atproto/common-web@^0.4.4", "@atproto/common-web@^0.4.7":
   version "0.4.17"
   resolved "https://registry.yarnpkg.com/@atproto/common-web/-/common-web-0.4.17.tgz#b034df76969da286e8644b4bfee732356a401bcd"
   integrity sha512-sfxD8NGxyoxhxmM9EUshEFbWcJ3+JHEOZF4Quk6HsCh1UxpHBmLabT/vEsAkDWl+C/8U0ine0+c/gHyE/OZiQQ==
@@ -399,7 +385,7 @@
     "@atproto/jwk" "0.6.0"
     jose "^5.2.0"
 
-"@atproto/jwk-webcrypto@0.2.0":
+"@atproto/jwk-webcrypto@^0.2.0":
   version "0.2.0"
   resolved "https://registry.yarnpkg.com/@atproto/jwk-webcrypto/-/jwk-webcrypto-0.2.0.tgz#31c88f350843b1a8e8d0cb422c1cb02f5dd59137"
   integrity sha512-UmgRrrEAkWvxwhlwe30UmDOdTEFidlIzBC7C3cCbeJMcBN1x8B3KH+crXrsTqfWQBG58mXgt8wgSK3Kxs2LhFg==
@@ -555,17 +541,6 @@
     "@atproto/syntax" "^0.4.3"
     tslib "^2.8.1"
 
-"@atproto/lexicon@^0.5.1":
-  version "0.5.2"
-  resolved "https://registry.yarnpkg.com/@atproto/lexicon/-/lexicon-0.5.2.tgz#c2fb39b952644c9d88203850e0d61a26b39338ec"
-  integrity sha512-lRmJgMA8f5j7VB5Iu5cp188ald5FuI4FlmZ7nn6EBrk1dgOstWVrI5Ft6K3z2vjyLZRG6nzknlsw+tDP63p7bQ==
-  dependencies:
-    "@atproto/common-web" "^0.4.4"
-    "@atproto/syntax" "^0.4.1"
-    iso-datestring-validator "^2.2.2"
-    multiformats "^9.9.0"
-    zod "^3.23.8"
-
 "@atproto/lexicon@^0.6.0", "@atproto/lexicon@^0.6.1":
   version "0.6.1"
   resolved "https://registry.yarnpkg.com/@atproto/lexicon/-/lexicon-0.6.1.tgz#cdde25248083b39cc903cb845f632abfd64ef51a"
@@ -577,36 +552,36 @@
     multiformats "^9.9.0"
     zod "^3.23.8"
 
-"@atproto/oauth-client-browser@^0.3.40":
-  version "0.3.40"
-  resolved "https://registry.yarnpkg.com/@atproto/oauth-client-browser/-/oauth-client-browser-0.3.40.tgz#57cb43d092a9f5a93e75066b1a4aea24e888b463"
-  integrity sha512-AlvHf1DYFRHw+J8uALUMhpclTbUTTkvLqzQeGBdAXxSGP8OefsOXXaSiY5Mh6zAYxek95/ypxYzNYncasgnMWg==
+"@atproto/oauth-client-browser@^0.3.11":
+  version "0.3.41"
+  resolved "https://registry.yarnpkg.com/@atproto/oauth-client-browser/-/oauth-client-browser-0.3.41.tgz#b740d8a194059cfddae49b284a79089ab24b0efe"
+  integrity sha512-4QTm8zPgm08vl53flrVmL+MS5IOhvWWctNZmEnPbvQ2t1ISw9Q5m815m2Sszi5ULMFjOqvT7lhKB7zQUn5gq5g==
   dependencies:
-    "@atproto-labs/did-resolver" "0.2.6"
-    "@atproto-labs/handle-resolver" "0.3.6"
-    "@atproto-labs/simple-store" "0.3.0"
-    "@atproto/did" "0.3.0"
-    "@atproto/jwk" "0.6.0"
-    "@atproto/jwk-webcrypto" "0.2.0"
-    "@atproto/oauth-client" "0.5.14"
-    "@atproto/oauth-types" "0.6.2"
+    "@atproto-labs/did-resolver" "^0.2.6"
+    "@atproto-labs/handle-resolver" "^0.3.6"
+    "@atproto-labs/simple-store" "^0.3.0"
+    "@atproto/did" "^0.3.0"
+    "@atproto/jwk" "^0.6.0"
+    "@atproto/jwk-webcrypto" "^0.2.0"
+    "@atproto/oauth-client" "^0.6.0"
+    "@atproto/oauth-types" "^0.6.3"
     core-js "^3"
 
-"@atproto/oauth-client@0.5.14":
-  version "0.5.14"
-  resolved "https://registry.yarnpkg.com/@atproto/oauth-client/-/oauth-client-0.5.14.tgz#e94780111c4c83eb0f5e9c74de5bc527685c2016"
-  integrity sha512-sPH+vcdq9maTEAhJI0HzmFcFAMrkCS19np+RUssNkX6kS8Xr3OYr57tvYRCbkcnIyYTfYcxKQgpwHKx3RVEaYw==
+"@atproto/oauth-client@^0.6.0":
+  version "0.6.0"
+  resolved "https://registry.yarnpkg.com/@atproto/oauth-client/-/oauth-client-0.6.0.tgz#efc729825ed0a6464dd9da0f75cd62b9fb069a19"
+  integrity sha512-F7ZTKzFptXgyihMkd7QTdRSkrh4XqrS+qTw+V81k5Q6Bh3MB1L3ypvfSJ6v7SSUJa6XxoZYJTCahHC1e+ndE6Q==
   dependencies:
-    "@atproto-labs/did-resolver" "0.2.6"
-    "@atproto-labs/fetch" "0.2.3"
-    "@atproto-labs/handle-resolver" "0.3.6"
-    "@atproto-labs/identity-resolver" "0.3.6"
-    "@atproto-labs/simple-store" "0.3.0"
-    "@atproto-labs/simple-store-memory" "0.1.4"
-    "@atproto/did" "0.3.0"
-    "@atproto/jwk" "0.6.0"
-    "@atproto/oauth-types" "0.6.2"
-    "@atproto/xrpc" "0.7.7"
+    "@atproto-labs/did-resolver" "^0.2.6"
+    "@atproto-labs/fetch" "^0.2.3"
+    "@atproto-labs/handle-resolver" "^0.3.6"
+    "@atproto-labs/identity-resolver" "^0.3.6"
+    "@atproto-labs/simple-store" "^0.3.0"
+    "@atproto-labs/simple-store-memory" "^0.1.4"
+    "@atproto/did" "^0.3.0"
+    "@atproto/jwk" "^0.6.0"
+    "@atproto/oauth-types" "^0.6.3"
+    "@atproto/xrpc" "^0.7.7"
     core-js "^3"
     multiformats "^9.9.0"
     zod "^3.23.8"
@@ -864,7 +839,7 @@
     ws "^8.12.0"
     zod "^3.23.8"
 
-"@atproto/xrpc@0.7.7", "@atproto/xrpc@^0.7.5", "@atproto/xrpc@^0.7.6", "@atproto/xrpc@^0.7.7":
+"@atproto/xrpc@^0.7.6", "@atproto/xrpc@^0.7.7":
   version "0.7.7"
   resolved "https://registry.yarnpkg.com/@atproto/xrpc/-/xrpc-0.7.7.tgz#c0e3106c854cb9bc7d3129de2f31b8256eb0ed11"
   integrity sha512-K1ZyO/BU8JNtXX5dmPp7b5UrkLMMqpsIa/Lrj5D3Su+j1Xwq1m6QJ2XJ1AgjEjkI1v4Muzm7klianLE6XGxtmA==
